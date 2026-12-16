@@ -1,19 +1,19 @@
 # Databricks Workshop: Overview
 
-A hands-on Databricks workshop for analysts at DfE, starting from the basics and progressing to getting existing processes to work with Databricks and setting up "jobs" & pipelines.
+A hands-on Databricks workshop for analysts at DfE, starting from the basics and progressing to getting existing processes to work with Databricks and setting up jobs & pipelines.
 
 * **Chapter 0 - Databricks fundamentals**: Getting set up in Databricks and understanding medallion architecture data storage.
 * **_Optional coding & Git learning_**: The learning resources sign-posted below are available for anyone needing upskilling in coding or Git version control before progressing on to the next Chapters.
 * **Chapter 1 - Coding in Databricks**: Connecting Databricks to Git (Azure DevOps and GitHub), working with notebooks, standard code scripts and the SQL Editor.
 * **Chapter 2 - Connecting to Databricks from RStudio or Positron**: Querying data stored in Databricks from local programs on your laptop.
 * **Chapter 3 - Migrating existing processes**: Options for getting existing R and SQL processes to work with Databricks.
-* **Chapter 4 - Using jobs & pipelines**: Chaining "notebooks" into pipelines, and using "jobs" to set up scheduled, automated runs of those pipelines.
+* **Chapter 4 - Using jobs & pipelines**: Chaining notebooks into pipelines, and using jobs to set up scheduled, automated runs of those pipelines.
 
 Each section includes exercises and knowledge checks to consolidate your understanding as you work through.
 
 ## Workshop structure
 
-![Map](../../../images/DatabricksWorkshop/workshop_map.png)
+![Map](../../images/DatabricksWorkshop/workshop_map.png)
 
 A facilitator-led workshop session covers **Chapter 0**, walking through the materials step-by-step with time for participants to work through exercises independently. Facilitators are available for support and to answer any questions.
 
