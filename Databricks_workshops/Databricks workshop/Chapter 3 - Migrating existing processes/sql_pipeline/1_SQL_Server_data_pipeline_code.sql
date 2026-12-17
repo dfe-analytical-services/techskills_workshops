@@ -3,7 +3,7 @@
 SQL Server Data Pineline Code
 ===============================================================================
 This code demonstrates an example of data processing using T-SQL (used in SQL 
-Server), including setup, a brief look at data structure, data manipulation, 
+Server Management Studio), including setup, a brief look at data structure, data manipulation, 
 joins, and calculations. This demonstrates some of the common functions and 
 processes that may be found in T-SQL code that is being translated to work with 
 Databricks following legacy servers being decomissioned. Your task is to 
@@ -14,7 +14,7 @@ This code mirrors the data processing steps in the r_pipeline folder.
 
 Pipeline stages:
   1. Check data - Look at data structure of Autumn 2025 pupils and schools data
-  2. Data Manipulation - Select columns and parse metadata, join pupils to 
+  2. Data manipulation - Select columns and parse metadata, join pupils to 
      schools
   3. Outputs - Produce average pupil premium by Ofsted rating summary
 ===============================================================================
