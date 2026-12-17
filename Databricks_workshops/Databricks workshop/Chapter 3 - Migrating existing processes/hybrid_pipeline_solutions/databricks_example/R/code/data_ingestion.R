@@ -16,7 +16,7 @@ dbExecute(con, "USE CATALOG catalog_40_copper_statistics_services;")
 ## Tell odbc which schema to use
 dbExecute(con, "USE rtarrant;")
 
-# Picking up where we left off in databricks, read in the table containing the intermediate output
+# Picking up where we left off in Databricks, read in the table containing the intermediate output
 # by sending a query to the database
 pupils_schools_aut <- dbGetQuery(
   con,
