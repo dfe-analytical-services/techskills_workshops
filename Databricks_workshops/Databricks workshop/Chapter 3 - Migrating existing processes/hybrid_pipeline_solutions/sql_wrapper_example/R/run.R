@@ -1,12 +1,10 @@
 ################################################################################
-# This script runs the entire R-based pipeline
+# This script runs the entire R/SQL hybrid pipeline
 
 # All scripts sourced here are stored in the code folder
-# All data read into the pipeline is stored in csv files in the data folder
-# Outputs are saved as csv files in the outputs folder
+# All data read into the pipeline is stored in the Databricks Unity Catalog
+# Outputs are written to the Unity Catalog in a schema called <your_name>
 
-# Note: Set your working directory to the r_pipeline folder before running
-# (Session -> Set Working Directory -> To Source File Location)
 ################################################################################
 
 ## Install required packages if not already installed
@@ -43,15 +41,15 @@ library(dfeR)
 
 ## Read in the data files
 source(
-  "Databricks_workshops/Databricks workshop/03 Migrating existing processes/hybrid_pipeline_solutions/2_sql_wrapper_solution/R/code/data_ingestion.R"
+  "Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/hybrid_pipeline_solutions/sql_wrapper_example/R/code/data_ingestion.R"
 )
 
 ## Carry out required manipulation of input data
 source(
-  "Databricks_workshops/Databricks workshop/03 Migrating existing processes/hybrid_pipeline_solutions/2_sql_wrapper_solution/R/code/data_manipulation.R"
+  "Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/hybrid_pipeline_solutions/sql_wrapper_example/R/code/data_manipulation.R"
 )
 
 ## Save output files
 source(
-  "Databricks_workshops/Databricks workshop/03 Migrating existing processes/hybrid_pipeline_solutions/2_sql_wrapper_solution/R/code/outputs.R"
+  "Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/hybrid_pipeline_solutions/sql_wrapper_example/R/code/outputs.R"
 )
