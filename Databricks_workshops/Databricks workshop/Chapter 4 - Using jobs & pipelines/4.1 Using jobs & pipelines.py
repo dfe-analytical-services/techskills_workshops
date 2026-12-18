@@ -78,7 +78,7 @@
 # MAGIC
 # MAGIC ![./../../../images/jobs_synopsis.png](././../../../images/jobs_synopsis.png "./../../../images/jobs_synopsis.png")
 # MAGIC
-# MAGIC You can view the run history or a job too; this screenshot shows that the job we're looking at has only had one run, and it succeeded (it's green!):
+# MAGIC You can view the run history of a job too; this screenshot shows that the job we're looking at has only had one run, and it succeeded (it's green!):
 # MAGIC
 # MAGIC ![./../../../images/jobs_run_history.png](././../../../images/jobs_run_history.png "./../../../images/jobs_run_history.png")
 # MAGIC
@@ -229,7 +229,7 @@
 # MAGIC
 # MAGIC Add a second parameter with a **Key** of "owner_group", and a **Value** of the RWC group that manages that catalog. 
 # MAGIC
-# MAGIC **Note:** You'll need to add apostrophes around the values:
+# MAGIC **Note:** You'll need to add backticks around the values:
 # MAGIC
 # MAGIC ![./../../../images/jobs_creation.png](././../../../images/DatabricksWorkshop/job_parameters.png)
 # MAGIC
@@ -282,4 +282,5 @@
 with open("Quiz Using Jobs & Pipelines.html", "r", encoding="utf-8") as f:
     html_content = f.read()
     displayHTML(html_content)
+
 
