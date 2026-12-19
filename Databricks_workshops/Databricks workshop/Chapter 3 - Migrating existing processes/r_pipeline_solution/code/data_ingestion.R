@@ -24,13 +24,13 @@ pupils_aut_raw <- dbGetQuery(con, "SELECT * FROM pupils_autumn_2025;")
 schools_aut_raw <- dbGetQuery(con, "SELECT * FROM schools_autumn_2025;")
 
 
-# Read in data from csv files for QA of migration ----
+# Read in data from csv files for QA ----
 
 ## Pupils - autumn term
-pupils_aut_raw_csv <- read.csv("Databricks_workshops/Databricks workshop/03 Migrating existing processes/r_pipeline/data/pupils_autumn_2025.csv")
+pupils_aut_raw_csv <- read.csv("Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/r_pipeline/data/pupils_autumn_2025.csv")
 
 ## Schools - autumn term
-schools_aut_raw_csv <- read.csv("Databricks_workshops/Databricks workshop/03 Migrating existing processes/r_pipeline/data/schools_autumn_2025.csv")
+schools_aut_raw_csv <- read.csv("Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/r_pipeline/data/schools_autumn_2025.csv")
 
 ## Check data files from Databricks catalog are the same as those in the data folder
 if (identical(pupils_aut_raw, pupils_aut_raw_csv) & identical(schools_aut_raw, schools_aut_raw_csv)) {

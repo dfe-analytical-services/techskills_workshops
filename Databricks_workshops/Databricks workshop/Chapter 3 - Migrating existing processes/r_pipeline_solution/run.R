@@ -2,8 +2,8 @@
 # This script runs the entire R-based pipeline
 
 # All scripts sourced here are stored in the code folder
-# All data inputs are sourced from the Databricks catalog
-# Outputs are saved as csv files in the original r_pipeline/outputs folder
+# All data inputs are sourced from the Databricks Unity Catalog
+# Outputs are saved to the Databricks Unity Catalog in a schema called <your_name>
 
 ################################################################################
 
@@ -26,10 +26,10 @@ library(odbc)
 library(DBI)
 
 ## Read in the data files
-source("Databricks_workshops/Databricks workshop/03 Migrating existing processes/r_pipeline_solution/code/data_ingestion.R")
+source("Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/r_pipeline_solution/code/data_ingestion.R")
 
 ## Carry out required manipulation of input data
-source("Databricks_workshops/Databricks workshop/03 Migrating existing processes/r_pipeline_solution/code/data_manipulation.R")
+source("Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/r_pipeline_solution/code/data_manipulation.R")
 
 ## Save output files
-source("Databricks_workshops/Databricks workshop/03 Migrating existing processes/r_pipeline_solution/code/outputs.R")
+source("Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/r_pipeline_solution/code/outputs.R")
