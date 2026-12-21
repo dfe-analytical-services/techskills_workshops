@@ -157,17 +157,17 @@
     <script>
         const allQuestions = [
             {
-                question: "In Databricks, do you have to use a Notebook to write and run code?",
+                question: "In Databricks, do you have to use a notebook to write and run code?",
                 options: [
-                    "Yes — Notebooks are the only way to run code",
+                    "Yes — notebooks are the only way to run code",
                     "No — you can also use standard single script files",
-                    "No — but R can only be run in Notebooks"
+                    "No — but R can only be run in notebooks"
                 ],
                 correct: 1,
-                explanation: "Databricks supports standard single script files as an alternative to Notebooks."
+                explanation: "Databricks supports standard single script files as an alternative to notebooks."
             },
             {
-                question: "Where in the Databricks UI do you navigate to create a new file?",
+                question: "Where in the Databricks interface do you navigate to to create a new file?",
                 options: [
                     "The Compute tab in the sidebar",
                     "The Workspace tab in the sidebar",
@@ -197,14 +197,14 @@
                 explanation: "You can create a file by clicking the 3 dots next to a folder, followed by Create and File."
             },
             {
-                question: "How can you change the language to R of a script file? (Select the BEST answer)",
+                question: "How can you change the language of a script to R? (Select the BEST answer)",
                 options: [
                     "Rename the file extension",
                     "Use the dropdown",
                     "Either rename the file extension or use the language dropdown"
                 ],
-                correct: 2,
-                explanation: "For R you can only rename the file extension."
+                correct: 0,
+                explanation: "To change the language of a script to R you need to rename the file extension."
             },
             {
                 question: "When renaming a file extension to change the language, which extensions are supported?",
@@ -234,64 +234,64 @@
                     "A job"
                 ],
                 correct: 1,
-                explanation: "As with Notebooks, you need to attach a compute instance to run a file."
+                explanation: "As with notebooks, you need to attach a compute instance to run a file."
             },
             {
                 question: "Which compute type is required to run R scripts in Databricks?",
                 options: [
-                    "Any compute instance",
-                    "A serverless SQL warehouse",
-                    "A dedicated personal compute configured for R"
+                    "Any compute type",
+                    "A serverless compute",
+                    "A personal compute"
                 ],
                 correct: 2,
                 explanation: "R requires a dedicated personal compute set up to run R."
             },
             {
-                question: "Python and SQL scripts can run on which type of compute?",
+                question: "SQL scripts can run on which type of compute?",
                 options: [
                     "Only personal compute",
                     "Any compute instance",
                     "Only serverless compute"
                 ],
                 correct: 1,
-                explanation: "Any compute instance should be able to run Python and SQL."
+                explanation: "Any compute instance can run SQL code."
             },
             {
                 question: "What happens when you click the play symbol at the top of a script file?",
                 options: [
                     "It saves the file to a Git repository",
-                    "The file runs and a window with output, terminal, and debugger appears",
-                    "It opens the file in a databricks editor"
+                    "The file runs and a window with **output**, **terminal**, and **debugger** appears",
+                    "It opens the file in a Databricks editor"
                 ],
                 correct: 1,
-                explanation: "Clicking play runs the file and opens a window with output, terminal, and debugger."
+                explanation: "Clicking play runs the file and opens a window with **output**, **terminal**, and **debugger**."
             },
             {
-                question: "Can Scala code be run from a standard script file on Databricks?",
+                question: "Can python code be run from a standard script file on Databricks?",
                 options: [
-                    "No — Scala only works in Notebooks",
-                    "Yes — Scala can be added to a personal compute and run from a file",
-                    "Yes — Scala runs on any shared compute"
+                    "No — python only works in notebooks",
+                    "Yes — python can be run from a script using a serverless or personal compute type",
+                    "Yes — python runs on any compute"
                 ],
                 correct: 1,
-                explanation: "Scala can be added to a personal compute and run from script files."
+                explanation: "Python can be run from script files using an appropriate compute type."
             },
             {
-                question: "Can bash scripts be run from a file on Databricks personal compute?",
+                question: "Can R scripts be run from a script on Databricks personal compute?",
                 options: [
-                    "No — bash is not supported",
-                    "Yes — bash scripts will run on personal compute",
+                    "No — R is not supported",
+                    "Yes — R scripts will run on personal compute",
                     "Only if the file is inside a Git repo"
                 ],
                 correct: 1,
-                explanation: "Bash scripts will also run on personal compute."
+                explanation: "R scripts will run with a personal compute."
             },
             {
-                question: "What is the main advantage of using script files over Notebooks?",
+                question: "What is the main advantage of using script files over notebooks?",
                 options: [
-                    "Script files run faster than Notebooks",
-                    "Script files are the standard single-file format developers are used to",
-                    "Script files support more languages than Notebooks"
+                    "Script files run faster than notebooks",
+                    "Script files are the standard single-file format most analysts are used to",
+                    "Script files support more languages than notebooks"
                 ],
                 correct: 1,
                 explanation: "Script files let you use the more standard single-file approach you may have previously been used to."
