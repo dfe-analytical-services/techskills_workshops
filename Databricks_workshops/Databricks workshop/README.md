@@ -23,11 +23,14 @@ Following the workshop session, participants are expected to work through the **
 * DataCamp "Introduction to R" course: https://app.datacamp.com/learn/courses/free-introduction-to-r
 * DataCamp "Introduction to SQL" course: https://app.datacamp.com/learn/courses/introduction-to-sql
 * Statistics Development Team's "Intro to R" workshop materials: https://github.com/dfe-analytical-services/techskills_workshops/blob/main/workshop_R.pdf
+* Analysts' Guide R guidance: https://dfe-analytical-services.github.io/analysts-guide/learning-development/r.html
+* Analysts' Guide SQL guidance: https://dfe-analytical-services.github.io/analysts-guide/learning-development/sql.html
 
 ## Optional Git version control learning resources
 * Git Academy: https://dfe-analytical-services.github.io/git-academy/
 * DataCamp "Introduction to Git" course: https://app.datacamp.com/learn/courses/introduction-to-git
 * Statistics Development Team's "Intro to Git" workshop materials: https://github.com/dfe-analytical-services/techskills_workshops/blob/main/workshop_DevOps.pdf
+* Analysts' Guide Git guidance: https://dfe-analytical-services.github.io/analysts-guide/learning-development/git.html 
 
 ## Help and support
 
@@ -38,3 +41,19 @@ There is a range of support available to workshop participants following the ses
 * The Statistics Development Team is available to contact by [email](mailto:statistics.development@education.gov.uk) at any time.
 
 **Please feel free to email the Statistics Development Team for help & support, or to offer feedback on this workshop, at: statistics.development@education.gov.uk.**
+
+## Contributors
+
+This Databricks workshop has been designed by the Statistics Development Team in collaboration with Databricks. 
+
+The following contributors were involved in its development:
+
+- Kimberly Hoskins
+- Lara Garbett
+- Robert Tarrant
+- Matthew Robinson
+- Lauren Snaathorst
+- Ethan Roy
+- Veera Madaan
+
+The team would also like to thank all of the pilot testers who volunteered to test the workshop in its early stages, and who kindly provided valuable feedback which helped to shape the version you see now!
