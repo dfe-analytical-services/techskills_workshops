@@ -38,11 +38,21 @@ DBI::dbWriteTable(
 
 # Check migrated output matches that from original pipeline ----
 avg_pupil_premium_by_ofsted_orig <- read.csv(
-  "Databricks_workshops/Databricks workshop/03 Migrating existing processes/sql_and_r_combination/outputs/avg_pupil_premium_by_ofsted.csv"
+  "Databricks_workshops/Databricks workshop/Chapter 3 - Migrating existing processes/hybrid_pipeline/outputs/avg_pupil_premium_by_ofsted.csv"
 )
 
 if (identical(avg_pupil_premium_by_ofsted_orig, avg_pupil_premium_by_ofsted)) {
-  paste("SUCCESS! Migrated output matches that from original pipeline")
+  message("SUCCESS! Updated output matches that from original pipeline")
+} else if (
+  identical(
+    avg_pupil_premium_by_ofsted_orig %>%
+    mutate(across(where(is.numeric), ~ round(.x, 5))),
+    avg_pupil_premium_by_ofsted %>%
+    as.data.frame() %>%
+    mutate(across(where(is.numeric), ~ round(.x, 5)))
+  )
+) {
+  warning("Updated output requires rounding to match original")
 } else {
-  stop("Migrated output does not match that from original pipeline")
+  stop("Updated output does not match that from original pipeline")
 }

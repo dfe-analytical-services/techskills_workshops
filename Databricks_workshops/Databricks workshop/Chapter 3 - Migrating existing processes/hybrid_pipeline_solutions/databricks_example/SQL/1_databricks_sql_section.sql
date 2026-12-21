@@ -3,9 +3,9 @@
 ----------------------------------------
 -- You might recognise this SQL code from the previous 'sql_pipeline' migration process.
 -- It is often the case that a data processing pipeline will use SQL initially for 
--- querying and manipulating tables, before turning to R for more complex analysis.
+-- querying and manipulating tables, before turning to R for more complex data manipulation.
 -- We have replicated this combined approach here, with initial processing performed in 
--- this 1_sql_section.sql file, and later analysis in the 2_r_section.R file.
+-- this file, and later analysis in R scripts.
 
 -- Define catalog being used
 USE CATALOG catalog_40_copper_analyst_training;
@@ -50,8 +50,7 @@ LEFT JOIN schools_aut s
   ON p.school_urn = s.school_urn;
 
 
--- Since we don't have write access to the analyst training catalog, you will have to your team's Databricks 
--- catalog in a schema called <your_name> ----
+-- Write the results to your team's Databricks catalog in a schema called <your_name> ----
 
 -- Specifying your team's catalog explicitly, create a schema called <your_name> if it doesn't already exist
 -- NOTE: You will need to change the catalog name to your own team's catalog name, and "rtarrant" to your own name!
